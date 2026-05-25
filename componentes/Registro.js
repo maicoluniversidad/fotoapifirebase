@@ -9,7 +9,6 @@ export default function Registro() {
   const [nombre, setNombre] = useState('');
   const [correo, setCorreo] = useState('');
   const [contrasena, setContrasena] = useState('');
-  const [fecha, setFecha] = useState('');
   const [telefono, setTelefono] = useState('');
   
   const navigation = useNavigation();
@@ -64,13 +63,7 @@ export default function Registro() {
         
       <TextInput placeholder="Contraseña (mín. 6 caracteres)" value={contrasena}
         onChangeText={setContrasena} secureTextEntry style={styles.input} />
-        
-      <TextInput placeholder="Fecha de nacimiento (DD/MM/AAAA)" value={fecha}
-        onChangeText={setFecha} style={styles.input} />
-        
-      <TextInput placeholder="Teléfono" value={telefono}
-        onChangeText={setTelefono} keyboardType="phone-pad"
-        style={styles.input} />
+
 
       <View style={styles.buttonContainer}>
         <Button title="Registrarse" onPress={handleRegistro} color="#2196F3" />

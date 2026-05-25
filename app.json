@@ -20,10 +20,19 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.maicollancheros.fotoapifirebase"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9dc0801f-aae8-49f1-a696-9baa66bad981"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
